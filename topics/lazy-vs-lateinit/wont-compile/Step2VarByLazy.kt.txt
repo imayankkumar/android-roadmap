@@ -1,0 +1,9 @@
+// Does not compile. Paste into the playground to see the error.
+// lazy only works with val: Lazy has no setValue().
+//
+// Expected error:
+// Type 'Lazy<String>' has no method 'setValue(Report, KMutableProperty1<*, *>, String)', so it cannot serve as a delegate for var (read-write property).
+
+class Report {
+    var summary: String by lazy { "3 items" }
+}

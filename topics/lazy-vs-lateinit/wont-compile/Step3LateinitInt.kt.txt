@@ -1,0 +1,9 @@
+// Does not compile. Paste into the playground to see the error.
+// Int compiles to a JVM int, which can't be null. Use Delegates.notNull<Int>().
+//
+// Expected error:
+// 'lateinit' modifier is not allowed on properties of primitive types.
+
+class Checkout {
+    lateinit var count: Int
+}

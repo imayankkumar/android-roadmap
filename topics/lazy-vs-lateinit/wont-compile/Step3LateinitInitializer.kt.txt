@@ -1,0 +1,9 @@
+// Does not compile. Paste into the playground to see the error.
+// A lateinit property can't have an initializer.
+//
+// Expected error:
+// 'lateinit' modifier is not allowed on properties with initializer.
+
+class Checkout {
+    lateinit var email: String = "hello@imayankkumar.com"
+}

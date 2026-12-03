@@ -1,0 +1,13 @@
+// Does not compile. Paste into the playground to see the error.
+// isInitialized only works where you can reach the field.
+//
+// Expected error:
+// Backing field of 'var email: String' is not accessible at this point.
+
+class Checkout {
+    lateinit var email: String
+}
+
+class Receipt(private val checkout: Checkout) {
+    fun canPrint() = checkout::email.isInitialized
+}

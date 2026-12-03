@@ -1,0 +1,9 @@
+// Does not compile. Paste into the playground to see the error.
+// lateinit uses null to mean "not set yet", so the type can't be nullable.
+//
+// Expected error:
+// 'lateinit' modifier is not allowed on properties of a type with nullable upper bound.
+
+class Checkout {
+    lateinit var email: String?
+}

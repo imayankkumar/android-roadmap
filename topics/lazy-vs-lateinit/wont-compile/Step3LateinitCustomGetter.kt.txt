@@ -1,0 +1,10 @@
+// Does not compile. Paste into the playground to see the error.
+// A lateinit property can't have a custom getter or setter.
+//
+// Expected error:
+// 'lateinit' modifier is not allowed on properties with a custom getter or setter.
+
+class Checkout {
+    lateinit var email: String
+        get() = field.lowercase()
+}
