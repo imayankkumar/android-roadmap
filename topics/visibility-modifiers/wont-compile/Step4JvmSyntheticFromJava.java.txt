@@ -1,0 +1,17 @@
+// Does not compile. Put this in other-module/src/main/java to see the error.
+// @JvmSynthetic hides buildAuthHeader() from the Java compiler.
+//
+// Expected error:
+// cannot find symbol
+//   symbol:   method buildAuthHeader(String)
+//   location: class Step4JavaCallersKt
+
+package com.imayankkumar.roadmap.visibility.other;
+
+import com.imayankkumar.roadmap.visibility.Step4JavaCallersKt;
+
+public class AuthFromJava {
+    public static String header() {
+        return Step4JavaCallersKt.buildAuthHeader("abc");
+    }
+}

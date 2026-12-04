@@ -1,0 +1,12 @@
+// Does not compile. Put this in other-module/ to see the error.
+// internal stops at the module boundary for Kotlin code.
+//
+// Expected error:
+// cannot access 'fun buildUserAgent(version: String): String': it is internal in file.
+// (The import line gets the same error.)
+
+package com.imayankkumar.roadmap.visibility.other
+
+import com.imayankkumar.roadmap.visibility.buildUserAgent
+
+fun userAgentFromOtherModule() = buildUserAgent("1.0")

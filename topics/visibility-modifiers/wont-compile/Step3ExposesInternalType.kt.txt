@@ -1,0 +1,9 @@
+// Does not compile. Paste into the playground to see the error.
+// A public function can't hand out an internal type.
+//
+// Expected error:
+// 'public' function exposes its 'internal' return type 'TokenStore'.
+
+internal class TokenStore
+
+fun tokens(): TokenStore = TokenStore()
