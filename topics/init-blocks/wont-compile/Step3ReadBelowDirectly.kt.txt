@@ -1,0 +1,16 @@
+// Does not compile. Paste into the playground to see the error.
+// Reading a property declared below the init block, directly, is caught by the compiler.
+// Through a function call it is not (see Step3NullInsideInit.kt).
+//
+// Expected error:
+// variable 'greeting' must be initialized.
+
+class Profile(name: String) {
+    val displayName = name.trim()
+
+    init {
+        println(greeting)
+    }
+
+    val greeting: String = "Hi, $displayName"
+}

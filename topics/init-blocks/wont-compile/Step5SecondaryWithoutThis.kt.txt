@@ -1,0 +1,11 @@
+// Does not compile. Paste into the playground to see the error.
+// When a class has a primary constructor, every secondary constructor must call it with this(...).
+//
+// Expected error:
+// primary constructor call expected.
+
+class Download(val url: String) {
+    constructor() {
+        println("secondary body")
+    }
+}
