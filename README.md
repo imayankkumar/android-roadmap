@@ -43,6 +43,7 @@ Every topic folder follows the same path:
 | lazy and lateinit | [What is the difference between lazy and lateinit in Kotlin, and what does by do?](https://imayankkumar.com/blog/kotlin-lazy-vs-lateinit/) | [Questions](https://imayankkumar.com/interview/kotlin-lazy-vs-lateinit/) | [topics/lazy-vs-lateinit](topics/lazy-vs-lateinit) |
 | Visibility modifiers | [What is the difference between public, private, protected and internal in Kotlin?](https://imayankkumar.com/blog/kotlin-visibility-modifiers/) | [Questions](https://imayankkumar.com/interview/kotlin-visibility-modifiers/) | [topics/visibility-modifiers](topics/visibility-modifiers) |
 | init blocks | [When does the init block run in Kotlin?](https://imayankkumar.com/blog/kotlin-init-block/) | [Questions](https://imayankkumar.com/interview/kotlin-init-block/) | [topics/init-blocks](topics/init-blocks) |
+| Higher-order functions | [What is a higher-order function in Kotlin?](https://imayankkumar.com/blog/kotlin-higher-order-functions/) | [Questions](https://imayankkumar.com/interview/kotlin-higher-order-functions/) | [topics/higher-order-functions](topics/higher-order-functions) |
 
 More topics are added as their posts go live.
 

@@ -1,0 +1,13 @@
+// Does not compile. Paste into the playground to see the error.
+// An inline function pastes its lambda into the caller, so there is no object
+// to keep. Storing the parameter needs noinline.
+//
+// Expected error:
+// illegal usage of inline parameter 'rule: (Int) -> Int'. Add 'noinline' modifier to the parameter declaration.
+
+var lastRule: ((Int) -> Int)? = null
+
+inline fun applyToAll(prices: IntArray, rule: (Int) -> Int) {
+    lastRule = rule
+    for (i in prices.indices) prices[i] = rule(prices[i])
+}
