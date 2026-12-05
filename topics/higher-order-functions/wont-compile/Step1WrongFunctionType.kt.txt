@@ -1,0 +1,14 @@
+// Does not compile. Paste into the playground to see the error.
+// discount must be (Int) -> Int: one Int in, one Int out.
+// A lambda with two parameters doesn't fit that type.
+//
+// Expected error:
+// argument type mismatch: actual type is '(Int, Int) -> Int', but '(Int) -> Int' was expected.
+
+fun finalPrice(price: Int, discount: (Int) -> Int): Int {
+    return discount(price)
+}
+
+fun main() {
+    println(finalPrice(80) { price: Int, off: Int -> price - off })
+}
