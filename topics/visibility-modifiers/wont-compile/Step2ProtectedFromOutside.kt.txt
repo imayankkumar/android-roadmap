@@ -1,0 +1,9 @@
+// Does not compile. Put this in src/main/kotlin/com/imayankkumar/roadmap/visibility/ to see the error.
+// Only BaseScreen and its subclasses can call title(), not other code in the same file or package.
+//
+// Expected error:
+// cannot access 'fun title(): String': it is protected in 'com.imayankkumar.roadmap.visibility.HomeScreen'.
+
+package com.imayankkumar.roadmap.visibility
+
+fun titleFromOutside() = HomeScreen().title()

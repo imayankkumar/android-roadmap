@@ -1,0 +1,7 @@
+// Does not compile. Paste into the playground to see the error.
+// protected needs a class: there is nothing to extend at the top of a file.
+//
+// Expected error:
+// modifier 'protected' is not applicable to 'top level function'.
+
+protected fun helper() = 1

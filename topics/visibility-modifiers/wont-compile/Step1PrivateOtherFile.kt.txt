@@ -1,0 +1,9 @@
+// Does not compile. Put this in src/main/kotlin/com/imayankkumar/roadmap/visibility/ to see the error.
+// Top-level private means "this file only", even inside the same package.
+//
+// Expected error:
+// cannot access 'fun normalize(email: String): String': it is private in file.
+
+package com.imayankkumar.roadmap.visibility
+
+fun normalizeFromOtherFile(email: String) = normalize(email)
