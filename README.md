@@ -42,6 +42,7 @@ Every topic folder follows the same path:
 | Objects | [What is an object in Kotlin, and how is it different from a class?](https://imayankkumar.com/blog/kotlin-object/) | [Questions](https://imayankkumar.com/interview/kotlin-object/) | [topics/objects](topics/objects) |
 | lazy and lateinit | [What is the difference between lazy and lateinit in Kotlin, and what does by do?](https://imayankkumar.com/blog/kotlin-lazy-vs-lateinit/) | [Questions](https://imayankkumar.com/interview/kotlin-lazy-vs-lateinit/) | [topics/lazy-vs-lateinit](topics/lazy-vs-lateinit) |
 | Visibility modifiers | [What is the difference between public, private, protected and internal in Kotlin?](https://imayankkumar.com/blog/kotlin-visibility-modifiers/) | [Questions](https://imayankkumar.com/interview/kotlin-visibility-modifiers/) | [topics/visibility-modifiers](topics/visibility-modifiers) |
+| init blocks | [When does the init block run in Kotlin?](https://imayankkumar.com/blog/kotlin-init-block/) | [Questions](https://imayankkumar.com/interview/kotlin-init-block/) | [topics/init-blocks](topics/init-blocks) |
 
 More topics are added as their posts go live.
 

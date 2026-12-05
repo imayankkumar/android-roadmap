@@ -1,0 +1,14 @@
+// Does not compile. Paste into the playground to see the error.
+// An init block can set a val once. Not twice.
+//
+// Expected error:
+// 'val' cannot be reassigned.
+
+class Username(raw: String) {
+    val value: String
+
+    init {
+        value = raw.trim()
+        value = value.lowercase()
+    }
+}

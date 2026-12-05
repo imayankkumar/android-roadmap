@@ -1,0 +1,13 @@
+// Does not compile. Paste into the playground to see the error.
+// A val with no value must be set in an init block.
+//
+// Expected error:
+// property must be initialized or be abstract.
+
+class Username(raw: String) {
+    val value: String
+
+    init {
+        println(raw)
+    }
+}
