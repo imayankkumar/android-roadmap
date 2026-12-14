@@ -1,0 +1,10 @@
+// Does not compile. Paste into the playground to see the error.
+// The field's type must be a subtype of the property's type.
+//
+// Expected error:
+// The type of the backing field must be a subtype of the property's type.
+
+class Cart {
+    val items: List<String>
+        field = mutableSetOf<String>()
+}

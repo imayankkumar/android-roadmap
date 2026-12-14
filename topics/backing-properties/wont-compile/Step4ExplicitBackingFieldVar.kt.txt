@@ -1,0 +1,11 @@
+// Does not compile. Paste into the playground to see the error.
+// An explicit backing field needs a val: final, with no custom getter.
+// (The playground has no kotlinx.coroutines, so MutableList stands in for MutableStateFlow.)
+//
+// Expected error:
+// Only 'val' properties with explicit backing fields are supported.
+
+class Cart {
+    var items: List<String>
+        field = mutableListOf()
+}
