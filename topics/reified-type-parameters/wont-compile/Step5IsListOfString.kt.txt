@@ -1,0 +1,8 @@
+// Does not compile. Paste into the playground to see the error.
+// Written directly, the compiler stops this check. isType<List<String>>() in
+// Step5WhereTheTypeIsLost.kt compiles and returns true.
+//
+// Expected error:
+// Cannot check for instance of erased type 'List<String>'.
+
+fun numbersAreStrings(value: Any): Boolean = value is List<String>

@@ -1,0 +1,22 @@
+// Does not compile. Paste into the playground to see the error.
+// go() has a plain T, so it has no real class to pass on to open<T>().
+// Every function up the chain needs reified too.
+//
+// Expected error:
+// Cannot use 'T' as reified type parameter. Use a class instead.
+
+// Stand-ins for the Android classes, as in AndroidStandIns.kt.
+open class Activity
+class DetailActivity : Activity()
+class Intent(val from: Context, val target: Class<*>)
+open class Context {
+    fun startActivity(intent: Intent) {}
+}
+
+inline fun <reified T : Activity> Context.open() {
+    startActivity(Intent(this, T::class.java))
+}
+
+fun <T : Activity> Context.go() {
+    open<T>()
+}
