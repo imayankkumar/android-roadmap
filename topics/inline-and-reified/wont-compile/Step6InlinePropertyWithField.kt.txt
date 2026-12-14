@@ -1,0 +1,12 @@
+// Does not compile. Paste into the playground to see the error.
+// An inline property is copied into the caller, so it can't store a value.
+//
+// Expected error:
+// Modifier 'inline' is not applicable to 'member property with backing field'.
+// Inline property cannot have a backing field.
+
+class Cart(val prices: List<Int>) {
+    inline var discount: Int = 0
+        get() = field
+        set(value) { field = value }
+}

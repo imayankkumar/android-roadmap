@@ -1,0 +1,11 @@
+// Does not compile. Paste into the playground to see the error.
+// A public inline function is copied into other modules, so it can't use private code.
+// Mark an internal function @PublishedApi to let it through (see Step2WhenNotToInline.kt).
+//
+// Expected error:
+// Public-API inline function cannot access non-public-API function.
+
+private fun formatTag(tag: String): String = "[${tag.uppercase()}]"
+
+inline fun logTagged(tag: String, message: () -> String): String =
+    formatTag(tag) + " " + message()

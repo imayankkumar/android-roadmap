@@ -47,6 +47,7 @@ Every topic folder follows the same path:
 | Visibility modifiers | [What is the difference between public, private, protected and internal in Kotlin?](https://imayankkumar.com/blog/kotlin-visibility-modifiers/) | [Questions](https://imayankkumar.com/interview/kotlin-visibility-modifiers/) | [topics/visibility-modifiers](topics/visibility-modifiers) |
 | init blocks | [When does the init block run in Kotlin?](https://imayankkumar.com/blog/kotlin-init-block/) | [Questions](https://imayankkumar.com/interview/kotlin-init-block/) | [topics/init-blocks](topics/init-blocks) |
 | Higher-order functions | [What is a higher-order function in Kotlin?](https://imayankkumar.com/blog/kotlin-higher-order-functions/) | [Questions](https://imayankkumar.com/interview/kotlin-higher-order-functions/) | [topics/higher-order-functions](topics/higher-order-functions) |
+| Inline functions | [When should you use inline functions in Kotlin?](https://imayankkumar.com/blog/kotlin-inline-functions/) | [Questions](https://imayankkumar.com/interview/kotlin-inline-functions/) | [topics/inline-and-reified](topics/inline-and-reified) |
 
 More topics are added as their posts go live.
 

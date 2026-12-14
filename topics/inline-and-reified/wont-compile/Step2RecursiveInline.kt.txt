@@ -1,0 +1,11 @@
+// Does not compile. Paste into the playground to see the error.
+// An inline function is copied into its caller. It can't copy itself into itself forever.
+//
+// Expected error:
+// Inline function 'fun countDown(from: Int, onTick: (Int) -> Unit): Unit' cannot be recursive.
+
+inline fun countDown(from: Int, onTick: (Int) -> Unit) {
+    if (from == 0) return
+    onTick(from)
+    countDown(from - 1, onTick)
+}
