@@ -1,0 +1,11 @@
+// Does not compile. Paste into the playground to see the error.
+// A companion extension needs a companion. This class doesn't declare one,
+// not even an empty one.
+//
+// Expected error:
+// Unresolved reference 'Companion'.
+
+class Otp(val code: String)
+
+fun Otp.Companion.fromSms(sms: String): Otp? =
+    Regex("\\d{6}").find(sms)?.value?.let { Otp(it) }

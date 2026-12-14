@@ -1,0 +1,12 @@
+// Does not compile. Paste into the playground to see the error.
+// isMuted computes its value on every read, so there is nowhere to store a starting value.
+//
+// Expected error:
+// Initializer is prohibited here because this property has no backing field.
+
+class Player {
+    var volume: Int = 50
+
+    val isMuted: Boolean = false
+        get() = volume == 0
+}

@@ -1,0 +1,7 @@
+// Does not compile. Paste into the playground to see the error.
+// T is erased at runtime, so a normal generic function has no class for it.
+//
+// Expected error:
+// Cannot use 'T' as reified type parameter. Use a class instead.
+
+fun <T : Any> nameOf(): String = T::class.simpleName.orEmpty()

@@ -1,0 +1,13 @@
+// Does not compile. Paste into the playground to see the error.
+// field only exists inside that property's getter and setter.
+//
+// Expected error:
+// Unresolved reference 'field'.
+
+class Player {
+    var volume: Int = 50
+
+    fun reset() {
+        field = 50
+    }
+}

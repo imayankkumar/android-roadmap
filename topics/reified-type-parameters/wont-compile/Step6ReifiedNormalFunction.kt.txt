@@ -1,0 +1,7 @@
+// Does not compile. Paste into the playground to see the error.
+// The real type only exists in the copied code, so reified needs inline.
+//
+// Expected error:
+// Only type parameters of inline functions can be reified.
+
+fun <reified T> isOfType(value: Any): Boolean = value is T

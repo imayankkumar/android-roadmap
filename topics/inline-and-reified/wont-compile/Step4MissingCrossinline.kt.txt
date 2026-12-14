@@ -1,0 +1,8 @@
+// Does not compile. Paste into the playground to see the error.
+// action is called inside a Runnable, which may run after the caller has finished.
+//
+// Expected error:
+// Cannot inline 'action: () -> Unit' here: it might contain non-local returns. Add 'crossinline' modifier to parameter declaration 'action: () -> Unit'.
+
+inline fun runLater(action: () -> Unit): Runnable =
+    Runnable { action() }

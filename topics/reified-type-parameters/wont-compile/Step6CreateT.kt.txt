@@ -1,0 +1,7 @@
+// Does not compile. Paste into the playground to see the error.
+// reified gives you the class, not a way to create one.
+//
+// Expected error:
+// Type parameter 'T' is not an expression.
+
+inline fun <reified T> create(): T = T()

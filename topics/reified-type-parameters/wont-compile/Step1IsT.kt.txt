@@ -1,0 +1,7 @@
+// Does not compile. Paste into the playground to see the error.
+// T is erased at runtime, so "is T" has nothing to check.
+//
+// Expected error:
+// Cannot check for instance of erased type 'T (of fun <T> isOfType)'.
+
+fun <T> isOfType(value: Any): Boolean = value is T

@@ -1,0 +1,10 @@
+// Does not compile. Paste into the playground to see the error.
+// A val is assigned once.
+//
+// Expected error:
+// 'val' cannot be reassigned.
+
+fun main() {
+    val email = "hello@imayankkumar.com"
+    email = "hi@imayankkumar.com"
+}

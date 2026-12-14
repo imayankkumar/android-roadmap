@@ -1,0 +1,14 @@
+// Does not compile. Paste into the playground to see the error.
+// eachPrice is a normal function, so its lambda is an object. return has nothing to leave.
+//
+// Expected error:
+// 'return' is prohibited here.
+
+fun eachPrice(prices: List<Int>, action: (Int) -> Unit) {
+    for (price in prices) action(price)
+}
+
+fun firstNegative(prices: List<Int>): Int? {
+    eachPrice(prices) { if (it < 0) return it }
+    return null
+}

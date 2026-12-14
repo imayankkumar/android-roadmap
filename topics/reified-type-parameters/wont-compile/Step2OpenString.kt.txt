@@ -1,0 +1,22 @@
+// Does not compile. Paste into the playground to see the error.
+// T : Activity means only activities can be passed. String isn't one.
+// For an extension function, Kotlin 2.4 reports this as a receiver mismatch.
+//
+// Expected error:
+// Candidate 'fun <reified T : Activity> Context.open(): Unit' is inapplicable because of a receiver type mismatch.
+
+// Stand-ins for the Android classes, as in AndroidStandIns.kt.
+open class Activity
+class DetailActivity : Activity()
+class Intent(val from: Context, val target: Class<*>)
+open class Context {
+    fun startActivity(intent: Intent) {}
+}
+
+inline fun <reified T : Activity> Context.open() {
+    startActivity(Intent(this, T::class.java))
+}
+
+fun openText(context: Context) {
+    context.open<String>()
+}

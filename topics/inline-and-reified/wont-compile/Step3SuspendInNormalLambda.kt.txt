@@ -1,0 +1,15 @@
+// Does not compile. Paste into the playground to see the error.
+// times is a normal function, so its lambda is not part of loadFirstPages.
+//
+// Expected error:
+// Suspension functions can only be called within coroutine body.
+
+suspend fun loadPage(page: Int) {}
+
+fun times(count: Int, action: (Int) -> Unit) {
+    for (i in 0 until count) action(i)
+}
+
+suspend fun loadFirstPages() {
+    times(3) { loadPage(it) }
+}

@@ -1,0 +1,17 @@
+// Does not compile. Paste into the playground to see the error.
+// Companion members belong to the class, not to an instance.
+// Java lets you call a static method on an instance. Kotlin doesn't.
+//
+// Expected error:
+// Unresolved reference 'parse' on receiver of type 'Otp'.
+
+class Otp private constructor(val code: String) {
+    companion object {
+        fun parse(text: String): Otp? = if (text.length == 6) Otp(text) else null
+    }
+}
+
+fun main() {
+    val otp = Otp.parse("482913")!!
+    otp.parse("105377")
+}

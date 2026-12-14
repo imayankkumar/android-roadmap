@@ -1,0 +1,11 @@
+// Does not compile. Paste into the playground to see the error.
+// A call to an open function is decided at runtime, so it can't be copied at compile time.
+//
+// Expected error:
+// 'inline' modifier on virtual members is prohibited. Only private or final members can be inlined.
+
+open class Logger {
+    open inline fun log(message: () -> String) {
+        println(message())
+    }
+}

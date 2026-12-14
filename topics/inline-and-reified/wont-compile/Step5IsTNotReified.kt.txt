@@ -1,0 +1,7 @@
+// Does not compile. Paste into the playground to see the error.
+// T is erased at runtime, so a normal generic function can't check it.
+//
+// Expected error:
+// Cannot check for instance of erased type 'T (of fun <T> List<Any>.countOf)'.
+
+fun <T> List<Any>.countOf(): Int = count { it is T }
