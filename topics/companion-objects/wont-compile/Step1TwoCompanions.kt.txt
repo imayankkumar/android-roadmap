@@ -1,0 +1,15 @@
+// Does not compile. Paste into the playground to see the error.
+// A class can have only one companion object.
+//
+// Expected error:
+// Only one companion object is allowed per class.
+
+class Otp private constructor(val code: String) {
+    companion object {
+        const val LENGTH = 6
+    }
+
+    companion object Factory {
+        fun parse(text: String): Otp? = if (text.length == 6) Otp(text) else null
+    }
+}

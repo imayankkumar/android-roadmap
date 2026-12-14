@@ -1,0 +1,13 @@
+// Does not compile. Paste into the playground to see the error.
+// The constructor is private, so only the companion's parse() can create an Otp.
+//
+// Expected error:
+// Cannot access 'constructor(code: String): Otp': it is private in 'Otp'.
+
+class Otp private constructor(val code: String) {
+    companion object {
+        fun parse(text: String): Otp? = if (text.length == 6) Otp(text) else null
+    }
+}
+
+val otp = Otp("12")
