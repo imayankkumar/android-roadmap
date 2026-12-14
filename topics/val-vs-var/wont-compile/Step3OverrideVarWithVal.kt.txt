@@ -1,0 +1,13 @@
+// Does not compile. Paste into the playground to see the error.
+// An open val can be overridden by a var, but not the other way round.
+//
+// Expected error:
+// 'var' property 'var title: String' defined in 'Screen' cannot be overridden by 'val' property 'val title: String'.
+
+open class Screen {
+    open var title: String = "Home"
+}
+
+class ReadOnlyScreen : Screen() {
+    override val title: String = "Home"
+}

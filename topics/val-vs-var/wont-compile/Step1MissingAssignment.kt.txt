@@ -1,0 +1,12 @@
+// Does not compile. Paste into the playground to see the error.
+// A val can be assigned later, but it must get a value on every path.
+// Here the else path skips it.
+//
+// Expected error:
+// Variable 'label' must be initialized.
+
+fun searchLabel(count: Int): String {
+    val label: String
+    if (count > 1) label = "searches"
+    return "$count $label"
+}

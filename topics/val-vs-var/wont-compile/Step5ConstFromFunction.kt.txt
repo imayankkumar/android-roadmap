@@ -1,0 +1,7 @@
+// Does not compile. Paste into the playground to see the error.
+// A const val must be known when the code compiles. A function call runs later.
+//
+// Expected error:
+// Const 'val' initializer must be a constant value.
+
+const val builtAt = System.currentTimeMillis()
