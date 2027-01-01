@@ -1,0 +1,19 @@
+// Does not compile. Paste into the playground to see the error.
+// Inside a lambda, this means the class around it (ClockScreen), not the Runnable.
+// Use object : Runnable when the task must post itself again.
+//
+// Expected error:
+// argument type mismatch: actual type is 'ClockScreen', but 'Runnable' was expected.
+
+class Handler {
+    fun postDelayed(r: Runnable, delayMillis: Long) {}
+}
+
+class ClockScreen(private val handler: Handler) {
+    val tick = Runnable {
+        updateClock()
+        handler.postDelayed(this, 1_000)
+    }
+
+    fun updateClock() {}
+}

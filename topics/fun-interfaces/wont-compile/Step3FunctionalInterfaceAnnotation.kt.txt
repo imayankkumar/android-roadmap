@@ -1,0 +1,19 @@
+// Does not compile. Paste into the playground to see the error.
+// Java's @FunctionalInterface doesn't enable SAM conversion on a Kotlin interface.
+// You get the same error as with no annotation. Only fun does the job.
+//
+// Expected error:
+// argument type mismatch: actual type is '(??? (Unknown lambda parameter type)) -> ??? (Unknown lambda return type)', but 'OnRetryListener' was expected.
+
+@FunctionalInterface
+interface OnRetryListener {
+    fun onRetry(attempt: Int)
+}
+
+fun setOnRetryListener(listener: OnRetryListener) {}
+
+fun retry(attempt: Int) {}
+
+fun main() {
+    setOnRetryListener { attempt -> retry(attempt) }
+}

@@ -1,0 +1,9 @@
+// Does not compile. Paste into the playground to see the error.
+// The one function to fill in can't be generic.
+//
+// Expected error:
+// functional interface cannot have an abstract method with type parameters.
+
+fun interface OnRetryListener {
+    fun <T> onRetry(value: T)
+}

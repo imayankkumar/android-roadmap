@@ -1,0 +1,10 @@
+// Does not compile. Paste into the playground to see the error.
+// A fun interface can't have a property without a value.
+//
+// Expected error:
+// functional interface cannot have abstract properties.
+
+fun interface OnRetryListener {
+    val maxTries: Int
+    fun onRetry(attempt: Int)
+}
