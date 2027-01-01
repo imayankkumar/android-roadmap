@@ -1,0 +1,18 @@
+// Does not compile. Paste into the playground to see the error.
+// SAM conversion works only for interfaces, not for abstract classes,
+// even one with a single abstract function.
+//
+// Expected error:
+// argument type mismatch: actual type is '(??? (Unknown lambda parameter type)) -> ??? (Unknown lambda return type)', but 'RetryHandler' was expected.
+
+abstract class RetryHandler {
+    abstract fun onRetry(attempt: Int)
+}
+
+fun setRetryHandler(handler: RetryHandler) {}
+
+fun retry(attempt: Int) {}
+
+fun main() {
+    setRetryHandler { attempt -> retry(attempt) }
+}

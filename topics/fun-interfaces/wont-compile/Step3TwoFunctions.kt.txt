@@ -1,0 +1,11 @@
+// Does not compile. Paste into the playground to see the error.
+// A fun interface must have exactly one function without a body,
+// so Kotlin knows which function the lambda fills in.
+//
+// Expected error:
+// functional interface must have exactly one abstract function.
+
+fun interface OnRetryListener {
+    fun onRetry(attempt: Int)
+    fun onCancel()
+}

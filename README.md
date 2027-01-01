@@ -49,6 +49,7 @@ Every topic folder follows the same path:
 | Higher-order functions | [What is a higher-order function in Kotlin?](https://imayankkumar.com/blog/kotlin-higher-order-functions/) | [Questions](https://imayankkumar.com/interview/kotlin-higher-order-functions/) | [topics/higher-order-functions](topics/higher-order-functions) |
 | Inline functions | [When should you use inline functions in Kotlin?](https://imayankkumar.com/blog/kotlin-inline-functions/) | [Questions](https://imayankkumar.com/interview/kotlin-inline-functions/) | [topics/inline-and-reified](topics/inline-and-reified) |
 | reified type parameters | [What does reified do in Kotlin?](https://imayankkumar.com/blog/kotlin-reified/) | [Questions](https://imayankkumar.com/interview/kotlin-reified/) | [topics/reified-type-parameters](topics/reified-type-parameters) |
+| fun interfaces | [What is a fun interface in Kotlin?](https://imayankkumar.com/blog/kotlin-fun-interface/) | [Questions](https://imayankkumar.com/interview/kotlin-fun-interface/) | [topics/fun-interfaces](topics/fun-interfaces) |
 
 More topics are added as their posts go live.
 
